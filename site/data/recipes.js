@@ -525,10 +525,14 @@ const RECIPES = [
   tags: ["high-protein", "burger"],
   servings: 9,
   itemUnit: "patty",
-  itemWeightG: 214,
+  itemWeightG: 208,
   prepTime: "30 min",
   cookTime: "8-10 min per batch + 90+ min chill",
-  notes: ["Yields 8-10 substantial patties."],
+  notes: [
+    "Yields 8-10 substantial patties.",
+    "v6 changes: porcini powder dropped; walnuts cut from 120g to 50g; more gluten, and the Methocel is dry-blended so it hydrates evenly instead of clumping; a third of the beans are blended to a paste to glue the rest.",
+    "Still crumbly? Bake the shaped patties at 180°C (350°F) for 12-15 min to set them, cool, then sear."
+  ],
   ingredients: [
     { group: "The Sautéed Flavour Base", name: "olive oil", qty: 2, unit: "tbsp", displayText: "2 tbsp", grams: 27 },
     { group: "The Sautéed Flavour Base", name: "red onion", qty: 1, unit: "count", displayText: "1 large, finely chopped", grams: 280 },
@@ -540,45 +544,44 @@ const RECIPES = [
     { group: "The Umami Liquid", name: "miso paste", qty: 2, unit: "tbsp", displayText: "red or white miso, 2 tbsp", grams: 32 },
     { group: "The Umami Liquid", name: "marmite", qty: 2, unit: "tsp", displayText: "2 tsp", grams: 12 },
     { group: "The Umami Liquid", name: "brown sugar", qty: 2, unit: "tsp", displayText: "light brown sugar (or maple syrup), 2 tsp", grams: 8 },
-    { group: "The Dry Mix & Binders", name: "dried porcini powder", qty: 3.5, unit: "tbsp", displayText: "3-4 tbsp", grams: 25 },
-    { group: "The Dry Mix & Binders", name: "vital wheat gluten", qty: 90, unit: "g", displayText: "3/4 cup, 90g", grams: 90 },
+    { group: "The Dry Mix & Binders", name: "vital wheat gluten", qty: 120, unit: "g", displayText: "1 cup, 120g", grams: 120 },
+    { group: "The Dry Mix & Binders", name: "methylcellulose", label: "Methocel F50", qty: 20, unit: "g", displayText: "Methocel F50, 5 tsp (~20g)", grams: 20 },
     { group: "The Dry Mix & Binders", name: "nutritional yeast", qty: 40, unit: "g", displayText: "1/2 cup, 40g", grams: 40 },
     { group: "The Dry Mix & Binders", name: "smoked paprika", qty: 2, unit: "tsp", displayText: "2 tsp", grams: 5 },
     { group: "The Dry Mix & Binders", name: "black pepper", qty: 1, unit: "tsp", displayText: "1 tsp", grams: 2.5 },
     { group: "The Dry Mix & Binders", name: "MSG", qty: 0.625, unit: "tsp", displayText: "1/2 - 3/4 tsp", grams: 3.75 },
     { group: "The Bulk & Final Binder", name: "kidney beans", qty: 850, unit: "g", displayText: "2 cans (15oz/425g each) red kidney or cannellini beans, rinsed, oven-dried", grams: 850 },
-    { group: "The Bulk & Final Binder", name: "walnuts", qty: 120, unit: "g", displayText: "toasted, 1 cup, 120g", grams: 120 },
+    { group: "The Bulk & Final Binder", name: "walnuts", qty: 50, unit: "g", displayText: "toasted, 1/2 cup, 50g", grams: 50 },
     { group: "The Bulk & Final Binder", name: "fresh coriander", qty: 0.5, unit: "cup", displayText: "chopped, 1/2 cup", grams: 8 },
-    { group: "The Bulk & Final Binder", name: "methylcellulose", qty: 16, unit: "g", displayText: "Methocel F50, 4 tsp (~16g)", grams: 16 },
     { group: "The Bulk & Final Binder", name: "water", qty: 120, unit: "ml", displayText: "ice-cold, 1/2 cup", grams: 120 }
   ],
   instructions: [
     { section: "1. Sauté the Flavour Base", steps: [
-      "Heat olive oil in a large skillet over medium heat. Cook onion and red pepper 10-15 min until very soft and jammy.",
+      "Heat olive oil in a large skillet over medium heat. Cook onion and red pepper 10-15 min until very soft, jammy and dry.",
       "Add garlic and tomato purée, cook 1 more minute. Scrape into a large bowl and cool completely."
     ]},
-    { section: "2. Prepare the Liquids", steps: [
-      "Whisk together all Umami Liquid ingredients until dissolved.",
-      "In a separate bowl, whisk methylcellulose into the ice-cold water until smooth. Pour the umami liquid into the methocel water and whisk to combine."
+    { section: "2. Prepare the Liquid", steps: [
+      "Whisk the Umami Liquid ingredients into the ice-cold water until the miso and Marmite dissolve. Keep it cold."
     ]},
-    { section: "3. Process the Bulk Ingredients", steps: [
-      "Pulse toasted walnuts in a food processor until coarsely ground.",
-      "Add the oven-dried beans, pulse 4-6 times only — keep it coarse and crumbly."
+    { section: "3. Blend the Dry Mix", steps: [
+      "Whisk the gluten, Methocel, nutritional yeast, paprika, pepper and MSG together thoroughly. Spreading the Methocel through the other powders stops it clumping when the liquid goes in."
     ]},
-    { section: "4. Combine", steps: [
-      "Add the bean/walnut mix to the cooled sautéed vegetables. Sprinkle over the Dry Mix ingredients and chopped coriander."
+    { section: "4. Process the Beans and Walnuts", steps: [
+      "Blend about a third of the beans (~280g) to a thick, smooth paste. This is the glue.",
+      "Pulse the toasted walnuts until coarsely ground, add the remaining beans and pulse 4-6 times so they stay chunky."
     ]},
     { section: "5. Bring it Together", steps: [
-      "Pour in the liquid binder. Mix by hand until just incorporated — do not overmix."
+      "Add the bean paste, the chunky bean/walnut mix and the coriander to the cooled vegetables. Sprinkle over the Dry Mix and stir to coat, then pour in the cold liquid.",
+      "Mix firmly with your hands for 2-3 minutes, squeezing and folding, until the mixture turns tacky and pulls into stringy strands. That is the gluten forming; it is what holds the patty together."
     ]},
     { section: "6. Chill", steps: [
-      "Cover and refrigerate at least 90 minutes so the gluten hydrates and the mixture firms up."
+      "Cover and refrigerate at least 90 minutes so the gluten and Methocel fully hydrate. Shape straight from the fridge: it binds best cold."
     ]},
     { section: "7. Shape", steps: [
-      "Divide into 8-10 portions. With damp hands, shape into patties 1/2-3/4 inch thick, dimple the centre."
+      "Divide into 8-10 portions. With damp hands, press each firmly into a ball, then flatten into patties 1/2-3/4 inch thick, dimple the centre. Pinch any cracked edges closed."
     ]},
     { section: "8. Cook", steps: [
-      "Heat oil in a cast-iron or non-stick skillet over medium-high. Cook patties 4-5 min per side until a deep crust forms and they feel firm. Cook in batches."
+      "Heat oil in a cast-iron or non-stick skillet over medium-high. Lay the patties in and don't touch them for 4-5 min, until a deep crust forms and they release on their own. Flip once and cook 4-5 min more until firm. Cook in batches."
     ]}
   ]
 }

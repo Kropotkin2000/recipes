@@ -553,8 +553,9 @@ ________________
 
 
 
-The Definitive Umami Burger (v5.0)
+The Definitive Umami Burger (v6.0)
 This recipe is optimized for a convincing meaty texture and a deep, complex umami flavor profile. It leverages modern binders and flavor layering for a truly gourmet result.
+v6 changes: porcini powder dropped; walnuts cut from 120g to 50g; more gluten, and the Methocel is dry-blended so it hydrates evenly instead of clumping; a third of the beans are blended to a paste to glue the rest.
 Yields: 8-10 substantial patties
 Prep Time: 30 minutes
 Chill Time: 90+ minutes
@@ -576,30 +577,30 @@ Part B: The Umami Liquid
 * 2 tsp Marmite
 * 2 tsp light brown sugar (or maple syrup)
 Part C: The Dry Mix & Binders
-* 3-4 tbsp dried porcini powder
-* 3/4 cup (90g) vital wheat gluten
+* 1 cup (120g) vital wheat gluten
+* 5 tsp (approx. 20g) Methylcellulose F50
 * 1/2 cup (40g) nutritional yeast
 * 2 tsp smoked paprika
 * 1 tsp black pepper
 * 1/2 - 3/4 tsp MSG
 Part D: The Bulk & Final Binder
 * 2 (15-oz / 425g) cans red kidney or cannellini beans, rinsed and oven-dried until matte
-* 1 cup (120g) toasted walnuts
+* 1/2 cup (50g) toasted walnuts
 * 1/2 cup chopped fresh coriander
-* 4 tsp (approx. 16g) Methylcellulose F50
 * 1/2 cup (120ml) ice-cold water
 ________________
 
 
 Instructions
 1. Sauté the Flavor Base: Heat olive oil in a large skillet over medium heat. Add the onion and red pepper and cook, stirring occasionally, for 10-15 minutes until very soft, jammy, and the moisture has cooked off. Add the minced garlic and tomato puree and cook for 1 more minute until fragrant. Scrape into a large mixing bowl and let it cool completely.
-2. Prepare the Liquids: In a small bowl, whisk together all ingredients from Part B (The Umami Liquid) until the sugar, miso, and Marmite are fully dissolved. In a separate, slightly larger bowl, whisk the Methylcellulose powder into the ice-cold water until smooth. Pour the Umami Liquid into the Methocel water and whisk to combine.
-3. Process the Bulk Ingredients: Place the toasted walnuts in a food processor and pulse until coarsely ground. Add the oven-dried beans. Pulse 4-6 times ONLY. The goal is a coarse, crumbly mixture with visible pieces of bean and nut, not a smooth paste.
-4. Combine the Burger Mixture: Add the processed bean/walnut mix to the large bowl with the cooled, sautéed vegetables. Sprinkle all ingredients from Part C (The Dry Mix) over the top, along with the chopped fresh coriander.
-5. Bring it Together: Pour the combined liquid binder (from step 2) over the mixture. Using your hands or a sturdy spatula, mix everything together until just incorporated. Do not overmix.
-6. Chill (Essential Step): Cover the bowl and refrigerate for at least 90 minutes, or up to a few hours. This step is crucial for the vital wheat gluten to hydrate and the mixture to firm up, ensuring a non-mushy texture.
-7. Shape the Patties: Divide the chilled mixture into 8-10 equal portions. With damp hands, gently shape each portion into a patty about ½ to ¾ inch thick. Press a shallow "dimple" into the center of each patty to help it cook flat.
-8. Cook: Heat a tablespoon of neutral oil in a cast-iron or non-stick skillet over medium-high heat. Cook the patties for 4-5 minutes per side, until a deep, dark brown crust forms and the patties feel firm to the touch. Cook in batches to avoid crowding the pan. Serve immediately.
+2. Prepare the Liquid: Whisk all ingredients from Part B (The Umami Liquid) into the ice-cold water until the sugar, miso, and Marmite are fully dissolved. Keep it cold.
+3. Blend the Dry Mix: Whisk all of Part C together thoroughly. Spreading the Methylcellulose through the other powders stops it clumping when the liquid goes in.
+4. Process the Beans and Walnuts: Blend about a third of the beans (~280g) to a thick, smooth paste. This is the glue. Separately, pulse the toasted walnuts until coarsely ground, add the remaining beans and pulse 4-6 times only, so they stay chunky.
+5. Bring it Together: Add the bean paste, the chunky bean/walnut mix and the coriander to the cooled vegetables. Sprinkle over the Dry Mix and stir to coat, then pour in the cold liquid. Mix firmly with your hands for 2-3 minutes, squeezing and folding, until the mixture turns tacky and pulls into stringy strands. That is the gluten forming, and it is what holds the patty together.
+6. Chill (Essential Step): Cover the bowl and refrigerate for at least 90 minutes, or up to a few hours, so the gluten and Methylcellulose fully hydrate. Shape straight from the fridge: the mixture binds best cold.
+7. Shape the Patties: Divide the chilled mixture into 8-10 equal portions. With damp hands, press each portion firmly into a ball, then flatten into a patty about ½ to ¾ inch thick. Pinch any cracked edges closed and press a shallow "dimple" into the center to help it cook flat.
+8. Cook: Heat a tablespoon of neutral oil in a cast-iron or non-stick skillet over medium-high heat. Lay the patties in and don't touch them for 4-5 minutes, until a deep, dark brown crust forms and they release on their own. Flip once and cook 4-5 minutes more until firm. Cook in batches to avoid crowding the pan. Serve immediately.
+Still crumbly? Bake the shaped patties at 180°C (350°F) for 12-15 minutes to set them, let them cool, then sear as above.
 
 
 
