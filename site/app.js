@@ -172,15 +172,17 @@
   }
 
   function bindGlobalEvents() {
+    var searchTimer = null;
     els.search.addEventListener("input", function (e) {
       state.search = e.target.value.trim().toLowerCase();
-      render();
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(function () { render(true); }, 150);
     });
     els.unitToggleBtns.forEach(function (btn) {
       btn.addEventListener("click", function () {
         state.unit = btn.getAttribute("data-unit");
         els.unitToggleBtns.forEach(function (b) { b.classList.toggle("active", b === btn); });
-        render();
+        render(true);
         if (currentOpenId) rerenderModal();
       });
     });
@@ -210,7 +212,7 @@
   function setMacroView(view) {
     state.macroView = view;
     els.macroViewBtns.forEach(function (b) { b.classList.toggle("active", b.getAttribute("data-macroview") === view); });
-    render();
+    render(true);
     if (currentOpenId) rerenderModal();
   }
 
@@ -384,8 +386,9 @@
 
   // ---------- grid ----------
 
-  function render() {
+  function render(calm) {
     var list = RECIPES.filter(matchesFilters);
+    els.grid.classList.toggle("calm", !!calm);
     els.grid.innerHTML = "";
     els.resultsCount.textContent = list.length + (list.length === 1 ? " recipe" : " recipes");
     els.emptyState.classList.toggle("hidden", list.length !== 0);
@@ -531,7 +534,7 @@
     els.modalOverlay.classList.add("hidden");
     document.body.classList.remove("modal-open");
     currentOpenId = null;
-    render();
+    render(true);
     if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
   }
 
@@ -666,6 +669,8 @@
             '<span class="hint">default ' + r.servings + '</span>' +
           '</div>' +
           sizeHtml +
+          ((state.servingOverrides[r.id] || state.sizeOverrides[r.id])
+            ? '<button type="button" class="reset-btn restore-btn" id="resetScale">↺ Reset to default</button>' : '') +
         '</div>' +
         yieldHtml +
         '<div class="nutri">' +
@@ -720,6 +725,13 @@
 
     m.querySelectorAll(".nutri-tabs button").forEach(function (b) {
       b.addEventListener("click", function () { setMacroView(b.getAttribute("data-view")); });
+    });
+
+    var resetScale = m.querySelector("#resetScale");
+    if (resetScale) resetScale.addEventListener("click", function () {
+      delete state.servingOverrides[r.id];
+      delete state.sizeOverrides[r.id];
+      rerenderModal();
     });
 
     var reset = m.querySelector("#resetCook");

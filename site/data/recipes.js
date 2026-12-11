@@ -522,7 +522,7 @@ const RECIPES = [
   id: "umami-burger",
   title: "The Definitive Umami Burger",
   category: "protein",
-  tags: ["high-protein", "burger"],
+  tags: ["seitan", "high-protein", "burger"],
   servings: 9,
   itemUnit: "patty",
   itemWeightG: 208,
@@ -530,7 +530,6 @@ const RECIPES = [
   cookTime: "8-10 min per batch + 90+ min chill",
   notes: [
     "Yields 8-10 substantial patties.",
-    "v6 changes: porcini powder dropped; walnuts cut from 120g to 50g; more gluten, and the Methocel is dry-blended so it hydrates evenly instead of clumping; a third of the beans are blended to a paste to glue the rest.",
     "Still crumbly? Bake the shaped patties at 180°C (350°F) for 12-15 min to set them, cool, then sear."
   ],
   ingredients: [

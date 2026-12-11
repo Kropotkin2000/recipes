@@ -555,7 +555,6 @@ ________________
 
 The Definitive Umami Burger (v6.0)
 This recipe is optimized for a convincing meaty texture and a deep, complex umami flavor profile. It leverages modern binders and flavor layering for a truly gourmet result.
-v6 changes: porcini powder dropped; walnuts cut from 120g to 50g; more gluten, and the Methocel is dry-blended so it hydrates evenly instead of clumping; a third of the beans are blended to a paste to glue the rest.
 Yields: 8-10 substantial patties
 Prep Time: 30 minutes
 Chill Time: 90+ minutes

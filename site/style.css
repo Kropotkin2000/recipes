@@ -325,6 +325,9 @@ button { font: inherit; }
 }
 
 /* ---------- grid + cards ---------- */
+/* Re-renders that aren't a new set of results (closing a recipe, switching
+   units, typing in search) skip the entrance animations. */
+.recipe-grid.calm .recipe-card, .recipe-grid.calm .macro-bar i { animation: none; }
 .recipe-grid {
   max-width: 1200px;
   margin: 0.9rem auto 3rem;
@@ -767,6 +770,15 @@ button { font: inherit; }
   font-size: 0.78rem;
 }
 .reset-btn:hover { color: var(--c); }
+.restore-btn {
+  align-self: center;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  background: var(--chip-bg);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-size: 0.82rem;
+}
 
 h3.section-title {
   display: flex;
@@ -949,7 +961,7 @@ h3.section-title small { font-size: 0.75rem; font-weight: 600; color: var(--text
 
 /* Phones and tablets: frosted-glass blur, 3D card layers and the animated
    title gradient are expensive to repaint on mobile GPUs, so swap them for
-   flat equivalents. The drifting blobs and entrance animations stay. */
+   flat equivalents. Card entrance animations stay. */
 @media (hover: none), (pointer: coarse), (max-width: 620px) {
   :root { --bg-elevated: rgba(255, 255, 255, 0.9); --chip-bg: rgba(255, 255, 255, 0.85); }
   :root[data-theme="dark"] { --bg-elevated: rgba(34, 24, 54, 0.92); --chip-bg: rgba(255, 255, 255, 0.1); }
@@ -961,7 +973,19 @@ h3.section-title small { font-size: 0.75rem; font-weight: 600; color: var(--text
   .card-banner::before { mask-image: none; -webkit-mask-image: none; opacity: 0.5; }
   .floaties span { filter: none; }
   .app-header h1 { animation: none; background-size: 100% 100%; }
-  .modal-hero .big-emoji { filter: none; }
+  .modal-hero .big-emoji { filter: none; animation: emojiIn 0.8s cubic-bezier(.34,1.56,.64,1) 0.1s both; }
+  /* One static, screen-sized background instead of four huge moving layers,
+     and no endless ambient animations keeping the GPU busy. */
+  .bg-blobs span { display: none; }
+  .bg-blobs {
+    background:
+      radial-gradient(circle at 0% 0%, #ff4f7b 0, transparent 55%),
+      radial-gradient(circle at 100% 35%, #ffb703 0, transparent 50%),
+      radial-gradient(circle at 30% 100%, #2ec4b6 0, transparent 55%),
+      radial-gradient(circle at 90% 85%, #8e5cff 0, transparent 45%);
+  }
+  .floaties span, .empty-state .big { animation: none; }
+  .recipe-card { box-shadow: 0 4px 14px rgba(60, 20, 80, 0.08); }
 }
 @media (prefers-color-scheme: dark) and ((hover: none) or (pointer: coarse) or (max-width: 620px)) {
   :root:not([data-theme="light"]) { --bg-elevated: rgba(34, 24, 54, 0.92); --chip-bg: rgba(255, 255, 255, 0.1); }
